@@ -244,7 +244,7 @@ Features:
     </extension>
 </addon>
 <addon id="plugin.video.themoviedb.helper"
-version="6.22.7"
+version="6.22.8"
 name="TMDb Helper"
 provider-name="jurialmunkey">
 <requires>
@@ -290,6 +290,10 @@ provider-name="jurialmunkey">
     <screenshot>resources/screenshot-01.jpg</screenshot>
     <screenshot>resources/screenshot-02.jpg</screenshot>
   </assets>
+  <news>- Extrafanart cycles through its slots without repeats; new setting to choose which slots are used
+- fanart.tv image URLs are requoted without importing requests
+- Ratings cache retries entries with missing provider values, and rolls back if a save fails
+- Monitor polling pauses while Kine has the GUI suspended</news>
 </extension>
 </addon>
 <addon id="repository.tralalaoh" name="Tralalaoh Repository" version="0.0.3" provider-name="tralalaoh">
@@ -362,7 +366,7 @@ provider-name="jurialmunkey">
     </extension>
 </addon>
 <addon id="script.skinvariables"
-version="2.3.16"
+version="2.3.17"
 name="Skin Variables"
 provider-name="jurialmunkey">
 <requires>
